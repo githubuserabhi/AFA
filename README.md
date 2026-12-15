@@ -1,2 +1,2 @@
-# AFA.html
+# AFA
 Farhana, Abhi, Akram
